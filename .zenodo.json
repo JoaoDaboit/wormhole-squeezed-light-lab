@@ -1,0 +1,24 @@
+{
+  "title": "Coupled Numerical Simulation of Squeezed States of Light and Traversable Wormhole Metrics (Exp. 008-014)",
+  "description": "An interactive computational physics suite (Experiments 008 to 014) modeling Morris-Thorne traversable wormholes in 4D and 5D Einstein-Gauss-Bonnet gravity coupled to squeezed states of light, EIT slow light, hollow-core photonic crystal waveguides, and speculative nonlinear quantum-curvature feedback.",
+  "creators": [
+    {
+      "name": "João",
+      "affiliation": "Independent Student Researcher, Santa Catarina, Brazil"
+    }
+  ],
+  "keywords": [
+    "traversable wormholes",
+    "Morris-Thorne metric",
+    "squeezed light",
+    "negative energy density",
+    "slow light",
+    "photonic crystal waveguides",
+    "Einstein-Gauss-Bonnet gravity",
+    "Ford-Roman quantum inequalities",
+    "computational physics"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "language": "por"
+}
