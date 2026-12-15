@@ -1,4 +1,6 @@
-[![DOI](https://doi.org/10.5281/zenodo.25253754)
+
+.. image:: https://zenodo.org/badge/github/1498307368.svg
+  :target: https://doi.org/10.5281/zenodo.25253754
 
 
 
