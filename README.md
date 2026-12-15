@@ -69,4 +69,3 @@ Para manter rigor científico estrito, este trabalho separa explicitamente resul
 1. Clone este repositório ou baixe os arquivos `Exp_012.html`, `Exp_013.html` e `Exp_014.html`.
 2. Abra qualquer arquivo `.html` diretamente em um navegador moderno (Chrome, Edge, Firefox ou Safari) — não requer instalação de servidores ou dependências externas.
 3. Utilize os botões de otimização automática ou exporte os relatórios completos em formato `.json` e `.csv` para reprodutibilidade.
-4. 
