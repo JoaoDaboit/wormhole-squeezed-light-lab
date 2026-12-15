@@ -1,9 +1,4 @@
 
-.. image:: https://zenodo.org/badge/github/1498307368.svg
-  :target: https://doi.org/10.5281/zenodo.25253754
-
-
-
 # Simulação Numérica Acoplada de Estados Comprimidos da Luz e Métricas de Buracos de Minhoca Atravessáveis (Exp. 008–014)
 ## Coupled Numerical Simulation of Squeezed States of Light and Traversable Wormhole Metrics (Exp. 008–014)
 
