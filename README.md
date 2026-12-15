@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org)](https://doi.org)
+https://doi.org/10.5281/zenodo.25253754)
 
 
 
